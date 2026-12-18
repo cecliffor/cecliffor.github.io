@@ -1096,6 +1096,7 @@ footer {
 }
 
 .coupon-fine {
+  align-items: center;
   font-size: 0.85rem;
   font-style: italic;
   color: #5a5a5a;
