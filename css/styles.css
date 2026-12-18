@@ -1047,16 +1047,6 @@ footer {
   box-shadow: 0 10px 30px rgba(8, 49, 4, 0.12);
 }
 
-.coupon-perforation {
-  height: 10px;
-  background: repeating-linear-gradient(
-    90deg,
-    #438950 0 12px,
-    transparent 12px 24px
-  );
-  opacity: 0.55;
-}
-
 .coupon-body {
   padding: 22px 24px 24px;
   display: flex;
