@@ -1021,3 +1021,146 @@ footer {
   display: block;
   margin-bottom: 4px;
 }
+
+/* ============================================
+   FREE CONSULT COUPON (homepage)
+   ============================================ */
+.value-block.value-block-split {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.value-block.value-block-split > .value-card {
+  margin: 0;
+}
+
+.coupon-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 2px dashed #438950;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(8, 49, 4, 0.12);
+}
+
+.coupon-perforation {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    #438950 0 12px,
+    transparent 12px 24px
+  );
+  opacity: 0.55;
+}
+
+.coupon-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.coupon-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  background: #438950;
+  color: #FFFFFF;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 60px;
+  margin-bottom: 14px;
+}
+
+.coupon-title {
+  font-family: 'Rethink Sans', sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: #083104;
+  margin: 0 0 10px;
+}
+
+.coupon-lead {
+  font-size: 1rem;
+  color: #2b2b2b;
+  margin: 0 0 14px;
+}
+
+.coupon-includes {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.coupon-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #2b2b2b;
+}
+
+.coupon-includes li i {
+  color: #438950;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.coupon-fine {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #5a5a5a;
+  margin: 0 0 18px;
+}
+
+.coupon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #438950;
+  color: #FFFFFF;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 60px;
+  transition: background 0.2s ease, transform 0.15s ease;
+  margin-top: auto;
+}
+
+.coupon-btn:hover,
+.coupon-btn:focus {
+  background: #083104;
+  transform: translateY(-1px);
+}
+
+.coupon-phone {
+  font-size: 0.9rem;
+  color: #2b2b2b;
+  text-align: center;
+  margin: 12px 0 0;
+}
+
+.coupon-phone a {
+  color: #083104;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .value-block.value-block-split {
+    grid-template-columns: 1fr;
+  }
+}
