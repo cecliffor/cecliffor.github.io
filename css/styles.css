@@ -1096,11 +1096,21 @@ footer {
 }
 
 .coupon-fine {
-  align-items: center;
   font-size: 0.85rem;
   font-style: italic;
   color: #5a5a5a;
   margin: 0 0 18px;
+  text-align: center;
+}
+
+.coupon-fine a {
+  color: #438950;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.coupon-fine a:hover {
+  color: #083104;
 }
 
 .coupon-btn {
