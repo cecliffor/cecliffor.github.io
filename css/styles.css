@@ -20,7 +20,7 @@ body {
 /* Typography */
 h1, h2, h3, .heading-large, .nav-links a, .hero-title, .section-title,
 .cta-button, .btn-primary, .btn-outline, .card-title, .doctor-name,
-.page-title, .faq-question {
+.page-title, .faq-question, .coupon-title {
   font-family: 'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
   font-weight: 700;
 }
@@ -1064,29 +1064,18 @@ footer {
   flex: 1;
 }
 
-.coupon-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  align-self: flex-start;
-  background: #438950;
-  color: #FFFFFF;
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 700;
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 5px 12px;
-  border-radius: 60px;
-  margin-bottom: 14px;
-}
-
 .coupon-title {
-  font-family: 'Rethink Sans', sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.5rem;
   line-height: 1.25;
   color: #083104;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
+}
+
+.coupon-title i {
+  color: #438950;
+  margin-right: 12px;
+  font-size: 1.5rem;
+  vertical-align: middle;
 }
 
 .coupon-lead {
